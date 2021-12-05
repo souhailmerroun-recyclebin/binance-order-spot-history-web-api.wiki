@@ -8,4 +8,4 @@ Using [https://laravel.com/docs/8.x/sail](https://laravel.com/docs/8.x/sail)
 
 You can deploy to Heroku with 1 click. 
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/souhailmerroun-poc/binance-order-history/tree/develop)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://github.com/souhailmerroun-poc/binance-order-history/tree/v0.0.2)
